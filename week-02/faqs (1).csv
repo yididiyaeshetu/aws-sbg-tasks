@@ -1,0 +1,11 @@
+question,answer,text
+What is Python?,Python is a popular programming language.,"Question: What is Python?
+Answer: Python is a popular programming language."
+What is machine learning?,Machine learning allows computers to learn from data.,"Question: What is machine learning?
+Answer: Machine learning allows computers to learn from data."
+What is artificial intelligence?,Artificial intelligence enables machines to perform tasks that require human intelligence.,"Question: What is artificial intelligence?
+Answer: Artificial intelligence enables machines to perform tasks that require human intelligence."
+What is deep learning?,Deep learning is a subset of machine learning using neural networks.,"Question: What is deep learning?
+Answer: Deep learning is a subset of machine learning using neural networks."
+What is Pandas?,Pandas is a Python library used for data analysis.,"Question: What is Pandas?
+Answer: Pandas is a Python library used for data analysis."
